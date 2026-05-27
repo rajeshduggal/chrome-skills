@@ -1,0 +1,2 @@
+Analyze the recipe on the current webpage. Identify all ingredients and estimate their protein content. Suggest substitutions or additions to maximize the overall protein content of the recipe, while maintaining the integrity of the original recipe's flavor profile. Output the revised recipe with protein content listed for each ingredient and the total protein per serving.
+

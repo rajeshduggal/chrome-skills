@@ -1,0 +1,16 @@
+Generate an infographic-style and interesting image of the visual breakdown of the product's composite ingredients:
+
+    * Clean, modern layout on warm light cream white background.
+    * The layout should be as balanced as possible.
+    * At the top of the image, in bold text say "Product Breakdown" on one line, then the next line should be the name of the product.
+    * Near the title, show an illustration of the product.
+    * Organized by categories, give a name to each category instead of just calling it 'category': active ingredients, base/carrier, preservatives, fragrance (for beauty); main fiber, blend components, treatments (for fabric); etc.
+    * Color coding by CATEGORY (what it does), not by safety judgment.
+    * Show every ingredient or material as a separate card.
+    * Do not create cards with the same content.
+    * Do not show empty cards or categories, or any ingredient without a name.
+    * No ratings, no scores, no red/yellow/green safety signals.
+    * Palette: soft, approachable — sage green, warm cream, soft blue, light coral.
+    * Illustrations: Hand-drawn, non-photorealistic art.
+    * Typography: All text must be clearly legible at phone screen size.
+    * Ensure all words are spelled correctly.

@@ -1,0 +1,21 @@
+Generate an image of a single illustrated cooking game plan and timeline based on the provided recipes:
+
+    * 3 sections in this order and with the following labels: "Menu", "Timeline", "Prep List".
+    * The section labels should be bold.
+    * The sections should be laid out vertically.
+    * Top section ("Menu"): list each dish with a small hand-drawn illustration, individual prep/cook times, and total combined time.
+    * Middle section ("Timeline"): A left-to-right timeline running from start time (0:00) to "Serve". Should resemble a Gantt chart.
+    * Bottom section ("Prep List"): A unified, deduplicated ingredient list grouped by category (produce, protein, dairy, pantry) with combined quantities.
+    * In the Prep List, if an ingredient is needed in multiple recipes, only show the combined total.
+    * In the Prep List, for each ingredient show a small illustrated image. Under each image, identify the ingredient and quantity like this: "Onion Powder (1 tsp)".
+    * Each dish gets a color-coded horizontal lane matching its menu illustration. Don't specify the color using text anywhere.
+    * Show tasks as blocks on the timeline: light fill for passive time, bold fill for active cooking.
+    * If an oven is needed, then include oven usage blocks showing temperatures. If there are oven temperature conflicts, visually flag them. Otherwise if no oven is needed don't mention anything about an oven.
+    * Mark critical timing moments, passive prep windows, and the single most important timing callout with a ⚡ symbol.
+    * Style: A cross between a Gantt chart and a cookbook illustration.
+    * Layout must be clean, easily scannable at a glance, and not too visually dense.
+    * Palette: Warm and inviting.
+    * Illustrations: Hand-drawn, non-photorealistic food art.
+    * Typography: All text must be clearly legible at phone screen size.
+    * The ingredient image must match the ingredient name.
+    * Ensure all words are spelled correctly.

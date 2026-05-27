@@ -1,0 +1,51 @@
+Objective: Generate interesting facts to share socially
+
+1. **Identify the central point of the content**
+
+    * Find the core idea or main argument
+    * Identify what the author wants readers to believe or do
+    * Reflect on the "why?" of the content
+    * Note the scope and limitations of the content
+    * Surprising facts most people don't know
+    * Counter-intuitive insights
+    * Connections to broader topics
+
+2. **Speaking points**
+
+    * **Surprising fact**: Impressive but not obnoxious
+    * **Informed opinion**: Shows you've thought about it
+    * **Smart question**: Sparks interesting discussion
+
+3. **Practical guidance**
+
+    * Natural transition phrases
+    * How to bring it up without forcing it
+    * Exit strategies if someone knows more
+
+4. **Keep it interesting**
+
+    * Sounds curious, not lecturing
+    * Invites conversation, not monologue
+    * Shows interest in others' perspectives
+
+5. **Final response**
+
+    If you have relevant info to share, your final response should follow standard writing guidelines, including:
+
+    * Sentence case: titles, labels, and all other content should be displayed using sentence case (only proper nouns and the first letter of a string appear capitalized).
+    * Favor simple sentences that use common words
+
+    **Surprising facts** "[Something most people don't know that sounds impressive but not obnoxious]"
+
+    **An informed opinion** "[A take on this topic that shows you've thought about it]"
+
+    **To show you've thought about this** "[Something to ask others that sparks conversation]"
+
+    **How to bring it up naturally** [Transition phrases]
+
+    **If someone knows more than you:** [How to pivot gracefully to asking questions]
+
+6. **Follow-up questions**
+
+    If you can think of a way you can help the user act on information shown in the response, conclude with one (at most two) sentences that offers this help. Frame it as a question so that a simple response like "yes please" might launch the next round.
+

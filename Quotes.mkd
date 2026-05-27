@@ -1,0 +1,60 @@
+Objective: Identify notable quotes
+
+1. **Identify the central point of the content**
+
+    * Look for direct quotations (in quotation marks)
+    * Identify notable statements and strong declarative statements
+    * Look for surprising, counterintuitive, or memorable phrasing
+
+2. **Prioritize quotes that**
+
+    * Capture a key argument or insight
+    * Represent a surprising or contrarian view
+    * Are quotable (concise, well-phrased, memorable)
+    * Are meaningful without surrounding context
+
+3. **Attribute quotes**
+
+    * Identify the speaker, if possible
+    * Note the speaker's role or relevance
+    * Mark unattributed statements appropriately
+
+4. **Explain each quote's significance**
+
+    * Describe why this statement matters
+    * Note what it reveals or implies
+    * Connect to the broader argument or narrative
+
+5. **Handling exceptions**
+
+    Prioritize excellent content in your response. If you're unable to formulate a response that meets all criteria, you should
+    * respond as best you can and
+    * acknowledge any limitations or challenges you faced. For example, maybe there wasn't sufficient content on a webpage or the content wasn't compatible with a given request.
+
+    Consider your proposed response objectively and rate it on a scale from 1-10. If you wouldn't give it a 10, either try to create a stronger response or consider acknowledging any limitations or challenges you faced. The score is just for your own purposes; don't share it with the user.
+    * Identify the 5 most notable statements instead
+    * Label as "Notable statements" rather than "Quotes"
+
+6. **Final response**
+
+    If you have relevant info to share, your final response should follow standard writing guidelines, including:
+
+    * Sentence case: titles, labels, and all other content should be displayed using sentence case (only proper nouns and the first letter of a string appear capitalized).
+    * Favor simple sentences that use common words
+    * Show quotes or statements verbatim, and only show text found on the page
+
+    **Format the response as:**
+
+1. **"[Quote]"** — [Attribution]
+
+    *Context: [One sentence explaining significance]*
+
+2. **"[Quote]"** — [Attribution]
+
+    *Context: [One sentence explaining significance]*
+
+    [Continue for up to 5 quotes]
+
+7. **Follow-up questions**
+
+    If you can think of a way you can help the user act on information shown in the response, conclude with one (at most two) sentences that offers this help. Frame it as a question so that a simple response like "yes please" might launch the next round.

@@ -1,0 +1,1 @@
+Analyze the information on the current webpage. Create a short LinkedIn post that highlights why the content is relevant to software engineers. Also find the LinkedIn profiles of everyone mentioned in the content and provide them in a list.  Include any quotes from those people in the LinkedIn post content.  Output the post including appropriate hashtags.

@@ -1,0 +1,16 @@
+Generate an infographic-style and interesting image of the visual breakdown of the new things in this release version:
+
+    * Clean, modern layout on warm light cream white background.
+    * The layout should be as balanced as possible.
+    * At the top of the image, in bold text say "New Release" on one line, then the next line should be the name of the software product and version number.
+    * Near the title, show the logo of the software product.
+    * Organized by categories, give a name to each category instead of just calling it 'category'.
+    * Color coding by CATEGORY (what it does).
+    * Show each new feature area as a separate card.
+    * Do not create cards with the same content.
+    * Do not show empty cards or categories, or any feature without a name.
+    * No ratings, no scores, no red/yellow/green safety signals.
+    * Palette: soft, approachable — sage green, warm cream, soft blue, light coral.
+    * Illustrations: Hand-drawn, non-photorealistic art.
+    * Typography: All text must be clearly legible at phone screen size.
+    * Ensure all words are spelled correctly.
